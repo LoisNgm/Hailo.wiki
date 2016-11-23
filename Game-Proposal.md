@@ -58,33 +58,5 @@ To get a score as high as you can within 60 seconds of avoiding bad objects and 
     <td>3. Jump (Main)  <br></td>
     <td></td>
   </tr>
-  <tr>
-    <td>Pang Jin Xiang</td>
-    <td>
-      1. Character  <br>
-      2. Falling Objects  <br>
-    </td>
-    <td></td>
-    <td>
-      1. Type of Falling object  <br>
-      2. Local Multiplayer  <br>
-      3. Snowball of death  <br>
-    </td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>Ngm Hui Min, Lois</td>
-    <td>
-      1. Collision Detection  <br>
-      2. Scoring  <br>
-      3. Life/Time Limit  <br>
-      4. Jump  <br>
-    </td>
-    <td></td>
-    <td>
-      1. Start/End Screen  <br>
-      2. Background Music and Sounds Effects  <br>
-    </td>
-    <td></td>
-  </tr>
+  
 </table>
