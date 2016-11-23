@@ -14,18 +14,10 @@
         5. Collision Detection (between objects and characters)
         6. Scoring
         7. Life/Time Limit
-</td>
+    </td>
+  </tr>
   <tr>
     <th>Advanced Functions/Features</th>
     <td></td>
-  <tr>
-    <td>Centro comercial Moctezuma</td>
-    <td>Francisco Chang</td>
-    <td>Mexico</td>
-  </tr>
-  <tr>
-    <td>Ernst Handel</td>
-    <td>Roland Mendel</td>
-    <td>Austria</td>
   </tr>
 </table>
