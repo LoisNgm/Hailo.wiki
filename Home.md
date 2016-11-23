@@ -16,4 +16,4 @@ Welcome to the Hailo wiki!
 
 # Others
 [Game Reference](http://www.neopets.com/games/game.phtml?game_id=676&size=regular&quality=high&play=true)  
-[Game Proposal]
+[[Game Proposal]]  
