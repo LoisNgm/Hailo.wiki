@@ -3,4 +3,4 @@ Welcome to the Hailo wiki!
 1. Git Bash: https://git-scm.com/downloads
 2. GitHub Desktop: https://desktop.github.com/
 
-<img src="http://thesmartlocal.com/media/reviews/photos/original/1d/0f/99/_1-1350293416.jpg" width="100">
+<img src="https://avatars2.githubusercontent.com/u/13171334?v=3&s=200">
