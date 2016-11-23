@@ -44,7 +44,7 @@ To get a score as high as you can within 60 seconds of avoiding bad objects and 
     <th>Done</th>
   </tr>
   <tr>
-    <td rowspan="3">Jessica Tan Hwee Ching <br></td>
+    <td rowspan="3">Jessica Tan Hwee Ching  <br></td>
     <td>1. Graphics  <br></td>
     <td></td>
     <td rowspan="3">1. Upgrade/Downgrade  <br></td>
