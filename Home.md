@@ -5,6 +5,6 @@ Welcome to the Hailo wiki!
 
 Git Bash: https://git-scm.com/downloads
 
-<img src="https://avatars2.githubusercontent.com/u/13171334?v=3&s=200" width="50">
+<img style="display:center" src="https://avatars2.githubusercontent.com/u/13171334?v=3&s=200" width="50">
 
 GitHub Desktop: https://desktop.github.com/
