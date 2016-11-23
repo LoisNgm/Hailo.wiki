@@ -92,8 +92,4 @@ To get a score as high as you can within 60 seconds of avoiding bad objects and 
   	<td rowspan="2">2. Falling objects</td>
   	<td rowspan="2"></td>
   </tr>
-  <tr>
-  	<td>4. Jump</td>
-  	<td></td>
-  </tr>
 </table>
