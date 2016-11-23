@@ -15,4 +15,4 @@ Welcome to the Hailo wiki!
 4. Click Install (will take a few mintues)  
 
 # Others
-Game Reference: [Igloo Garage Sale The Game](http://www.neopets.com/games/game.phtml?game_id=676&size=regular&quality=high&play=true)
+[Game Reference](http://www.neopets.com/games/game.phtml?game_id=676&size=regular&quality=high&play=true)
