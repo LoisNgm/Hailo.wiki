@@ -1,4 +1,4 @@
-# Table of Contents
+﻿# Table of Contents
 1. [Game Description](#game-description)
 2. [Features/Functions](#features/functions)
 3. [Task Allocation](#task-allocation)
@@ -42,5 +42,19 @@ To get a score as high as you can within 60 seconds of avoiding bad objects and 
     <th>Done</th>
     <th>Advanced Task</th>
     <th>Done</th>
+  </tr>
+  <tr>
+    <td rowspan="3">Jessica Tan Hwee Ching</td>
+    <td>1. Graphics</td>
+    <td></td>
+    <td rowspan="3">1. Upgrade/Downgrade</td>
+    <td rowspan="3"></td>
+  </tr>
+  <tr>
+  	<td>2. Ice Cube</td>
+  	<td></td>
+  </tr>
+  <tr>
+  	<td>3. Jump (Main)</td>
   </tr>
 </table>
