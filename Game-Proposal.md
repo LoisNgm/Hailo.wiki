@@ -35,8 +35,8 @@ To get a score as high as you can within 60 seconds of avoiding bad objects and 
 </table>
 
 ## Task Allocation
-<table bgcolor="white">
-  <tr bgcolor="gainsboro">
+<table bgcolor="#FFFFFF>
+  <tr bgcolor="DCDCDC">
     <th>Name</th>
     <th>Basic Tasks</th>
     <th>Done</th>
