@@ -43,20 +43,4 @@ To get a score as high as you can within 60 seconds of avoiding bad objects and 
     <th>Advanced Task</th>
     <th>Done</th>
   </tr>
-  <tr>
-    <td rowspan="3">Jessica Tan Hwee Ching  <br></td>
-    <td>1. Graphics  <br></td>
-    <td></td>
-    <td rowspan="3">1. Upgrade/Downgrade  <br></td>
-    <td rowspan="3"></td>
-  </tr>
-  <tr>
-    <td>2. Ice Cube  <br></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>3. Jump (Main)  <br></td>
-    <td></td>
-  </tr>
-  
 </table>
