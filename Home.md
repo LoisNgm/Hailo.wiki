@@ -8,3 +8,6 @@ Git Bash: https://git-scm.com/downloads
 <img src="https://avatars2.githubusercontent.com/u/13171334?v=3&s=200" width="75">
 
 GitHub Desktop: https://desktop.github.com/
+
+# Others
+[[How to download git desktop]]
