@@ -48,16 +48,19 @@ To get a score as high as you can within 60 seconds of avoiding bad objects and 
     <td>1. Graphics  <br></td>
     <td></td>
     <td>1. Upgrade/Downgrade  <br></td>
+    <td></td>
   </tr>
   <tr>
     <td></td>
     <td>2. Ice Cube  <br></td>
     <td></td>
     <td></td>
+    <td></td>
   </tr>
   <tr>
     <td></td>
     <td>3. Jump (Main)  <br></td>
+    <td></td>
     <td></td>
     <td></td>
   </tr>
