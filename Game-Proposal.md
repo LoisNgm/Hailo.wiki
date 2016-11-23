@@ -35,8 +35,8 @@ To get a score as high as you can within 60 seconds of avoiding bad objects and 
 </table>
 
 ## Task Allocation
-<table>
-  <tr>
+<table bgcolor="#FFFFFF" border="1px">
+  <tr bgcolor="#DCDCDC">
     <th>Name</th>
     <th>Basic Tasks</th>
     <th>Done</th>
@@ -56,5 +56,44 @@ To get a score as high as you can within 60 seconds of avoiding bad objects and 
   </tr>
   <tr>
   	<td>3. Jump (Main)</td>
+  	<td></td>
+  </tr>
+  <tr>
+    <td rowspan="3">Pang Jin Xiang</td>
+    <td>1. Character</td>
+    <td></td>
+    <td>1. Type of falling object</td>
+    <td></td>
+  </tr>
+  <tr>
+  	<td rowspan="2">2. Falling objects</td>
+  	<td rowspan="2"></td>
+  	<td>2. Local Multiplayer</td>
+  	<td></td>
+  </tr>
+  <tr>
+  	<td>3. Snowball of death</td>
+  	<td></td>
+  </tr>
+  <tr>
+    <td rowspan="4">Ngm Hui Min, Lois</td>
+    <td>1. Collision Detection</td>
+    <td></td>
+    <td rowspan="2">1. Start/End Screen</td>
+    <td rowspan="2"></td>
+  </tr>
+  <tr>
+  	<td>2. Scoring</td>
+  	<td></td>
+  </tr>
+  <tr>
+  	<td>3. Life/Time Limit</td>
+  	<td></td>
+  	<td rowspan="2">2. Falling objects</td>
+  	<td rowspan="2"></td>
+  </tr>
+  <tr>
+  	<td>4. Jump</td>
+  	<td></td>
   </tr>
 </table>
