@@ -61,7 +61,7 @@ To get a score as high as you can within 60 seconds of avoiding bad objects and 
   <tr>
     <td rowspan="3">Pang Jin Xiang</td>
     <td>1. Character</td>
-    <td></td>
+    <td>:white_check_mark:</td>
     <td>1. Type of falling object</td>
     <td></td>
   </tr>
@@ -97,3 +97,5 @@ To get a score as high as you can within 60 seconds of avoiding bad objects and 
   	<td></td>
   </tr>
 </table>
+
+To add tick: :white_check_mark:
