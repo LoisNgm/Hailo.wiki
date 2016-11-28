@@ -2,6 +2,7 @@
 1. [Game Description](#game-description)
 2. [Features/Functions](#features/functions)
 3. [Task Allocation](#task-allocation)
+4. [Deadline](#deadline)
 
 ## Game Description  
 To get a score as high as you can within 60 seconds of avoiding bad objects and collecting good objects or until the number of hearts you have becomes 0. Normal objects in the game will increase the player’s score, good objects will power up the player and bad objects will decrease the player’s score or power down the player. Hail will occasionally fall as well and will freeze the player, making them unable to move until they are unfrozen. To quickly unfreeze the player, the player will have to continuously press the down arrow key to unfreeze themselves. Players also do have to avoid the snowball of death by jumping over it otherwise they lose all their hearts/life in the game.
@@ -95,3 +96,6 @@ To get a score as high as you can within 60 seconds of avoiding bad objects and 
 </table>
 
 To add tick: :white_check_mark:
+
+## Deadline
+<b> 7th December 2016 @ 8:30AM </b>
