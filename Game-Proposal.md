@@ -56,12 +56,12 @@ To get a score as high as you can within 60 seconds of avoiding bad objects and 
   </tr>
   <tr>
   	<td>3. Jump (Main)</td>
-  	<td></td>
+  	<td>:white_check_mark:</td>
   </tr>
   <tr>
     <td rowspan="3">Pang Jin Xiang</td>
     <td>1. Character</td>
-    <td></td>
+    <td>:white_check_mark:</td>
     <td>1. Type of falling object</td>
     <td></td>
   </tr>
@@ -89,11 +89,7 @@ To get a score as high as you can within 60 seconds of avoiding bad objects and 
   <tr>
   	<td>3. Life/Time Limit</td>
   	<td></td>
-  	<td rowspan="2">2. Falling objects</td>
-  	<td rowspan="2"></td>
-  </tr>
-  <tr>
-  	<td>4. Jump</td>
+  	<td>2. Falling objects</td>
   	<td></td>
   </tr>
 </table>
