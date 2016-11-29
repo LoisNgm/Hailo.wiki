@@ -79,7 +79,7 @@ To get a score as high as you can within 60 seconds of avoiding bad objects and 
   <tr>
     <td rowspan="4">Ngm Hui Min, Lois</td>
     <td>1. Collision Detection</td>
-    <td></td>
+    <td>:white_check_mark:</td>
     <td rowspan="2">1. Start/End Screen</td>
     <td rowspan="2"></td>
   </tr>
@@ -90,7 +90,7 @@ To get a score as high as you can within 60 seconds of avoiding bad objects and 
   <tr>
   	<td>3. Life/Time Limit</td>
   	<td></td>
-  	<td>2. Falling objects</td>
+  	<td>2. Design graphics, make background music and sound effects</td>
   	<td></td>
   </tr>
 </table>
