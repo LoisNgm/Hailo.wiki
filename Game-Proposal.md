@@ -85,7 +85,7 @@ To get a score as high as you can within 60 seconds of avoiding bad objects and 
   </tr>
   <tr>
   	<td>2. Scoring</td>
-  	<td></td>
+  	<td>:white_check_mark:</td>
   </tr>
   <tr>
   	<td>3. Life/Time Limit</td>
