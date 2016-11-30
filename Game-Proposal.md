@@ -68,7 +68,7 @@ To get a score as high as you can within 60 seconds of avoiding bad objects and 
   </tr>
   <tr>
   	<td rowspan="2">2. Falling objects</td>
-  	<td rowspan="2"></td>
+  	<td rowspan="2">:white_check_mark:</td>
   	<td>2. Local Multiplayer</td>
   	<td></td>
   </tr>
