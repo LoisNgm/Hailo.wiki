@@ -64,7 +64,7 @@ To get a score as high as you can within 60 seconds of avoiding bad objects and 
     <td>1. Character</td>
     <td>:white_check_mark:</td>
     <td>1. Type of falling object</td>
-    <td></td>
+    <td>:white_check_mark:</td>
   </tr>
   <tr>
   	<td rowspan="2">2. Falling objects</td>
