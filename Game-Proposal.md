@@ -49,7 +49,7 @@ To get a score as high as you can within 60 seconds of avoiding bad objects and 
     <td>1. Graphics</td>
     <td>:white_check_mark:</td>
     <td rowspan="3">1. Upgrade/Downgrade</td>
-    <td rowspan="3"></td>
+    <td rowspan="3">:white_check_mark:</td>
   </tr>
   <tr>
   	<td>2. Ice Cube</td>
@@ -70,18 +70,18 @@ To get a score as high as you can within 60 seconds of avoiding bad objects and 
   	<td rowspan="2">2. Falling objects</td>
   	<td rowspan="2">:white_check_mark:</td>
   	<td>2. Local Multiplayer</td>
-  	<td></td>
+  	<td>:white_check_mark:</td>
   </tr>
   <tr>
   	<td>3. Snowball of death</td>
-  	<td></td>
+  	<td>:white_check_mark:</td>
   </tr>
   <tr>
     <td rowspan="4">Ngm Hui Min, Lois</td>
     <td>1. Collision Detection</td>
     <td>:white_check_mark:</td>
     <td rowspan="2">1. Start/End Screen</td>
-    <td rowspan="2"></td>
+    <td rowspan="2">:white_check_mark:</td>
   </tr>
   <tr>
   	<td>2. Scoring</td>
@@ -89,9 +89,9 @@ To get a score as high as you can within 60 seconds of avoiding bad objects and 
   </tr>
   <tr>
   	<td>3. Life/Time Limit</td>
-  	<td></td>
+  	<td>:white_check_mark:</td>
   	<td>2. Design graphics, make background music and sound effects</td>
-  	<td></td>
+  	<td>:white_check_mark:</td>
   </tr>
 </table>
 
